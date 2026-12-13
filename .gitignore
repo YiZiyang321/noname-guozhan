@@ -1,0 +1,11 @@
+**/node_modules/
+**/dist/
+**/output/
+**/Guozhan-Data/
+**/Guozhan-Browser-Data/
+*.env
+*.log
+*.zip
+*.env.*
+*.local
+**/guozhan-review*.json
